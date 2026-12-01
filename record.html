@@ -2,7 +2,7 @@
 <html lang="ko"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>p</title>
+<title>pp</title>
 <style>
 body{margin:0;font-family:"Noto Sans KR",system-ui,sans-serif;background:#fafafa;color:#222;line-height:1.6}
 main{max-width:760px;margin:0 auto;padding:24px 16px}
@@ -156,36 +156,30 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 <nav class="st-nav" data-studio="nav">
   <div class="st-nav-in">
     <a class="st-nav-a" href="index.html">대출 기록</a>
-    <a class="st-nav-a" href="return.html">반납 기록</a>
-    <a class="st-nav-a is-on" href="record.html">독서 기록</a>
+    <a class="st-nav-a is-on" href="return.html">반납 기록</a>
+    <a class="st-nav-a" href="record.html">독서 기록</a>
   </div>
 </nav>
 
 <main>
-  <h1 class="st-h">독서 기록 일지🔥</h1>
-  <p class="st-p">빌린 책을 얼마나 읽었는지 기록해요.</p>
-  <div class="st-dset">
-    <div class="st-sec st-timer" data-st="timer" data-min="50">
-      <p class="st-tlabel">독서 타이머</p>
-      <p class="st-tnum">50:00</p>
-      <div>
-        <button class="st-btn st-tgo" type="button">시작</button>
-        <button class="st-btn st-trs" type="button">처음으로</button>
-      </div>
-    </div>
-    <form class="st-sec st-dform" data-st="dform" data-tab="독서 시간" data-api="https://script.google.com/macros/s/AKfycbwlRcL0sUm_PiX_dsskGleLNX_tu4l1Ei1u3cAeFSTQHcIe5kjzj_dEf0kCEr5qXFjryg/exec">
-      <h2 class="st-h">독서 시간 기록</h2>
-      <label class="st-fl"><span>날짜</span><input name="날짜" required="" type="date" data-today=""></label>
-      <label class="st-fl"><span>시간(분)</span><div class="st-uw"><input name="시간(분)" required="" type="number" inputmode="decimal" step="any" min="0"><span class="st-u">분</span></div></label>
-      <label class="st-fl"><span>도서 제목</span><input name="한 일" type="text" maxlength="100"></label>
-      <button class="st-btn st-sub" type="submit">저장하기</button>
-      <p class="st-fmsg" aria-live="polite"></p>
-    </form>
-  </div>
+  <h1 class="st-h">반납할 기간 확인📌</h1>
+  <p class="st-p">대출 기록을 보고 반납할 도서들을 기록해요.</p>
+  
+  <h2 class="st-h">오늘의 반납한 도서 확인</h2>
+  <div class="st-sec st-check" data-st="check">
+    <label class="st-ci"><input type="checkbox"></label><label class="st-ci"><input type="checkbox"></label><label class="st-ci"><input type="checkbox"></label>
 
-  <section class="st-sec st-dlist" data-st="dlist" data-tab="독서 시간" data-api="https://script.google.com/macros/s/AKfycbwlRcL0sUm_PiX_dsskGleLNX_tu4l1Ei1u3cAeFSTQHcIe5kjzj_dEf0kCEr5qXFjryg/exec" data-show="한 일,시간(분),날짜,createdAt" data-view="card" data-sort="createdAt" data-desc="1" data-limit="20">
+    
+    <label class="st-ci"><input type="checkbox"></label>
+    <label class="st-ci"><input type="checkbox"></label>
+    <div class="st-bar">
+      <i></i>
+    </div>
+    <p class="st-cnt"></p>
+  </div>
+  <section class="st-sec st-dlist" data-st="dlist" data-tab="대출 기록" data-api="https://script.google.com/macros/s/AKfycbwlRcL0sUm_PiX_dsskGleLNX_tu4l1Ei1u3cAeFSTQHcIe5kjzj_dEf0kCEr5qXFjryg/exec" data-show="제목,저자,날짜,분류,createdAt" data-view="card" data-sort="createdAt" data-desc="1" data-limit="20">
     <div class="st-dl-top">
-      <h2 class="st-h">기록 목록</h2>
+      <h2 class="st-h">대출 목록</h2>
       <button class="st-dl-rf" type="button">↻ 새로고침</button>
     </div>
     <div class="st-dl-out" aria-live="polite"></div>
